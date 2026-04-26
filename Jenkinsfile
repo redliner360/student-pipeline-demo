@@ -23,10 +23,7 @@ pipeline {
                     usernameVariable: 'DOCKER_USER',
                     passwordVariable: 'DOCKER_TOKEN'
                 )]) {
-                    powershell '''
-                        $ErrorActionPreference = "Stop"
-                        $env:DOCKER_TOKEN | docker login -u $env:DOCKER_USER --password-stdin
-                    '''
+                    bat "docker login -u \"%DOCKER_USER%\" -p \"%DOCKER_TOKEN%\""
                 }
             }
         }
