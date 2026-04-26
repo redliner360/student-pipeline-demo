@@ -41,7 +41,7 @@ git init
 git add .
 git commit -m "Initial student pipeline demo"
 git branch -M main
-git remote add origin https://github.com/redliner240/student-pipeline-demo.git
+git remote add origin https://github.com/redliner360/student-pipeline-demo.git
 git push -u origin main
 ```
 
